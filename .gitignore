@@ -1,0 +1,19 @@
+# build directories
+**/build/
+**/build-*/
+
+# FetchContent cache
+.deps/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compile commands (symlink OK but not the actual file in build/)
+compile_commands.json
